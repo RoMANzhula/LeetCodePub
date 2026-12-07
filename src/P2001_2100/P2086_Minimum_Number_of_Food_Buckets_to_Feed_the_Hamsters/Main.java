@@ -52,6 +52,9 @@ public class Main {
 
 }
 
+//Complexity:
+// time and space - O(n)
+
 
 //You are given a 0-indexed string hamsters where hamsters[i] is either:
 //'H' indicating that there is a hamster at index i, or
