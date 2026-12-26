@@ -39,7 +39,8 @@ public class Main {
 }
 
 //Complexity:
-// time and space - O(n)
+// time - O(n)
+// space - O(1)
 
 
 //You are given an array bulbs of integers between 1 and 100.
