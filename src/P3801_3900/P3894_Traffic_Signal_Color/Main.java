@@ -31,6 +31,9 @@ public class Main {
 
 }
 
+//Complexity:
+// time and space - O(1)
+
 
 //You are given an integer timer representing the remaining time (in seconds) on a traffic signal.
 //The signal follows these rules:
